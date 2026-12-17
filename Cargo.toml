@@ -1,0 +1,18 @@
+[package]
+name = "ara1211"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1211 Inventory Consultant - warehouse bottleneck diagnosis, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1211"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1211"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
