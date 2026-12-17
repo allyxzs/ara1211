@@ -1,0 +1,49 @@
+{
+  "zones": [
+    {
+      "name": "Receiving",
+      "demandPerDay": 900,
+      "capacityPerDay": 1250,
+      "queueUnits": 300,
+      "staff": 6,
+      "errorRatePct": 1.2,
+      "leadHours": 4
+    },
+    {
+      "name": "Put-away",
+      "demandPerDay": 880,
+      "capacityPerDay": 1050,
+      "queueUnits": 620,
+      "staff": 5,
+      "errorRatePct": 0.8,
+      "leadHours": 8
+    },
+    {
+      "name": "Picking",
+      "demandPerDay": 970,
+      "capacityPerDay": 820,
+      "queueUnits": 2400,
+      "staff": 9,
+      "errorRatePct": 2.6,
+      "leadHours": 12
+    },
+    {
+      "name": "Packing",
+      "demandPerDay": 840,
+      "capacityPerDay": 875,
+      "queueUnits": 700,
+      "staff": 7,
+      "errorRatePct": 1.9,
+      "leadHours": 6
+    },
+    {
+      "name": "Shipping",
+      "demandPerDay": 800,
+      "capacityPerDay": 1270,
+      "queueUnits": 150,
+      "staff": 4,
+      "errorRatePct": 0.5,
+      "leadHours": 3
+    }
+  ]
+}
